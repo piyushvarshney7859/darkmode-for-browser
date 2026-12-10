@@ -1,0 +1,12 @@
+/* Base dark mode */
+.dark-mode-pro {
+  filter: invert(1) hue-rotate(180deg) !important;
+  background: #111 !important;
+}
+
+/* Fix images/videos */
+.dark-mode-pro img,
+.dark-mode-pro video,
+.dark-mode-pro iframe {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
